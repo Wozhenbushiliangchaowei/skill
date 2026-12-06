@@ -5,189 +5,9 @@
       "discovered_at": "2026-02-28T06:11:46.028190",
       "description": ""
     },
-    "makenotion/claude-code-notion-plugin": {
+    "Vladimir-Human/humanizer-ru": {
       "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-03-30T04:36:06.656544",
-      "description": ""
-    },
-    "coreyhaines31/marketingskills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-02-28T06:11:46.109720",
-      "description": ""
-    },
-    "video-db/skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-03-07T03:50:49.944482",
-      "description": ""
-    },
-    "coupler-io/skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-30T08:01:49.698686",
-      "description": ""
-    },
-    "hlibsuslov/telegram-bot-ui": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-11-30T11:01:31.992671",
-      "description": ""
-    },
-    "shouldnotappearcalm/a-share-skill": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-07-11T05:11:30.667702",
-      "description": ""
-    },
-    "agiwhitelist/auteur": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-08-19T02:54:10.369007",
-      "description": ""
-    },
-    "pachca/openapi": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-11-06T08:54:54.439032",
-      "description": ""
-    },
-    "EveryInc/charlie-cfo-skill": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-02-28T06:11:46.109754",
-      "description": ""
-    },
-    "NeoLabHQ/context-engineering-kit": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-03-05T04:02:24.313965",
-      "description": ""
-    },
-    "hermoso-ai/hermoso": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-11-30T11:01:31.992610",
-      "description": ""
-    },
-    "aklofas/kicad-happy": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-04-16T04:50:26.794919",
-      "description": ""
-    },
-    "OneWave-AI/claude-skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-03T07:34:20.570984",
-      "description": ""
-    },
-    "dankofly/perfectify": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-08-26T03:01:32.222545",
-      "description": ""
-    },
-    "kyy-logs/code-review-gate-skill": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-11-16T08:58:56.263575",
-      "description": ""
-    },
-    "adkit/ads-skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-11-16T08:58:56.263649",
-      "description": ""
-    },
-    "orwa-mahmoud/nightshift": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-11-16T08:58:56.263602",
-      "description": ""
-    },
-    "OyadotAI/oya-browser": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-11-30T11:01:31.992729",
-      "description": ""
-    },
-    "hqhq1025/skill-optimizer": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-04-14T04:44:31.965661",
-      "description": ""
-    },
-    "apitube/news-api-skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-08-24T03:00:07.941291",
-      "description": ""
-    },
-    "rainmanjam/poka-yoke": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-09-06T06:50:04.264856",
-      "description": ""
-    },
-    "Continuum-AI-Corp/OrcaReplay": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-09-15T07:10:12.227781",
-      "description": ""
-    },
-    "renezander030/capcut-cli": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-09-23T07:20:00.022583",
-      "description": ""
-    },
-    "ilyautov/small-business-ru": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-09-16T07:12:37.696927",
-      "description": ""
-    },
-    "deusyu/translate-book": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-03-24T04:07:55.842108",
-      "description": ""
-    },
-    "QingYunA/answer-me-with-html": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-11-06T08:54:54.438952",
-      "description": ""
-    },
-    "VoltAgent/voltagent": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-02-28T06:11:46.109786",
-      "description": ""
-    },
-    "redis/agent-skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-05-04T05:33:15.897039",
-      "description": ""
-    },
-    "arcmira/mcp": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-11-02T08:52:20.291367",
-      "description": ""
-    },
-    "kklimuk/docx-cli": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-29T08:00:11.564913",
-      "description": ""
-    },
-    "sno-ai/sno-station-skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-30T08:01:49.698824",
-      "description": ""
-    },
-    "Digidai/product-manager-skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-03-18T04:13:12.616083",
-      "description": ""
-    },
-    "NotMyself/claude-win11-speckit-update-skill": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-02-28T06:11:46.109680",
-      "description": ""
-    },
-    "taisly/agent": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-07-11T05:11:30.667750",
-      "description": ""
-    },
-    "frmoretto/clarity-gate": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-02-28T06:11:46.109649",
-      "description": ""
-    },
-    "openaccountants/openaccountants": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-04-17T04:48:18.099204",
-      "description": ""
-    },
-    "resend/resend-skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-04-05T04:27:58.191475",
+      "discovered_at": "2026-08-13T04:09:14.345092",
       "description": ""
     },
     "Nanako0129/sepia": {
@@ -195,704 +15,9 @@
       "discovered_at": "2026-09-06T06:50:04.264654",
       "description": ""
     },
-    "csthink/dashmotion": {
+    "raintree-technology/hig-doctor": {
       "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-07-11T05:11:30.667803",
-      "description": ""
-    },
-    "BingoWon/apple-rag-mcp": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-11-30T11:01:31.992872",
-      "description": ""
-    },
-    "deanpeters/Product-Manager-Skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-03-04T03:59:05.699901",
-      "description": ""
-    },
-    "qingsongcui/ContextCore": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-11-30T11:01:31.992737",
-      "description": ""
-    },
-    "GiaSip/giasip-skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-03T07:34:20.571193",
-      "description": ""
-    },
-    "metalbear-co/skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-05-05T05:13:28.060844",
-      "description": ""
-    },
-    "omkamal/pypict-claude-skill": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-02-28T06:11:46.109778",
-      "description": ""
-    },
-    "vercel-labs/agent-skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-30T08:01:49.698769",
-      "description": ""
-    },
-    "nextlevelbuilder/ui-ux-pro-max-skill": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-02-28T06:11:46.109744",
-      "description": ""
-    },
-    "angular/skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-04-21T04:47:34.668930",
-      "description": ""
-    },
-    "busabase/busabase": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-11-16T08:58:56.263653",
-      "description": ""
-    },
-    "tushaarmehtaa/tushar-skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-28T07:54:23.307539",
-      "description": ""
-    },
-    "NVIDIA/skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-05-25T06:26:02.113163",
-      "description": ""
-    },
-    "ZhuLinsen/alphasift": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-11-30T11:01:31.992606",
-      "description": ""
-    },
-    "wrsmith108/linear-claude-skill": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-02-28T06:11:46.109740",
-      "description": ""
-    },
-    "hyper-elements/hyper-elements": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-11-30T11:01:31.992579",
-      "description": ""
-    },
-    "zscole/model-hierarchy-skill": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-02-28T06:11:46.109674",
-      "description": ""
-    },
-    "plasma-ai/fractal": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-08-14T04:05:30.662299",
-      "description": ""
-    },
-    "ehmo/platform-design-skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-02-28T06:11:46.109721",
-      "description": ""
-    },
-    "checkout-page/ecommerce-skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-30T08:01:49.698864",
-      "description": ""
-    },
-    "soba-labs/langchain-agent-skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-11-16T08:58:56.263664",
-      "description": ""
-    },
-    "Xquik-dev/x-twitter-scraper": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-05-09T05:20:30.072315",
-      "description": ""
-    },
-    "ilyautov/humanizer-ru": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-09-15T07:10:12.228021",
-      "description": ""
-    },
-    "Neeeophytee/finding-unknowns-skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-08-13T04:09:14.345124",
-      "description": ""
-    },
-    "ognjengt/founder-skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-02-28T06:11:46.109746",
-      "description": ""
-    },
-    "heygen-com/hyperframes": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-31T07:58:40.726436",
-      "description": ""
-    },
-    "AIDevGTM/gtm-cofounder": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-08-04T05:12:47.019802",
-      "description": ""
-    },
-    "robzolkos/skill-rails-upgrade": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-02-28T06:11:46.109679",
-      "description": ""
-    },
-    "everyinfra/seo-skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-11-16T08:58:56.263428",
-      "description": ""
-    },
-    "zincio/skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-08-24T03:00:07.941083",
-      "description": ""
-    },
-    "VoltAgent/official-mcp-servers": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-05T08:18:56.397707",
-      "description": ""
-    },
-    "PSPDFKit-labs/nutrient-agent-skill": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-02-28T06:11:46.109696",
-      "description": ""
-    },
-    "tt-a1i/archify": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-09-06T06:50:04.264901",
-      "description": ""
-    },
-    "first-fluke/oh-my-agent": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-29T08:00:11.564983",
-      "description": ""
-    },
-    "stjbrown/agent-knowledge": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-08-13T04:09:14.345071",
-      "description": ""
-    },
-    "aaron-he-zhu/aaron-marketing-skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-07-11T05:11:30.667813",
-      "description": ""
-    },
-    "unbrowse-ai/unbrowse": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-07T08:08:25.310069",
-      "description": ""
-    },
-    "degausai/wonda": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-04-17T04:48:18.099189",
-      "description": ""
-    },
-    "citlyze/citlyze-skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-08-24T03:00:07.941080",
-      "description": ""
-    },
-    "ibelick/ui-skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-02-28T06:11:46.109714",
-      "description": ""
-    },
-    "pattern-ai-labs/agentcall": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-06-24T06:05:10.068579",
-      "description": ""
-    },
-    "skymanbp/cc-tree": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-23T06:56:38.054877",
-      "description": ""
-    },
-    "CSS-Electronics/can-bus-reverse-engineering-skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-11-30T11:01:31.992778",
-      "description": ""
-    },
-    "duyunzhoudyz/dyz-gongwen-skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-11-06T08:54:54.439212",
-      "description": ""
-    },
-    "obra/superpowers-lab": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-02-28T06:11:46.109712",
-      "description": ""
-    },
-    "makenotion/notion-cookbook": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-03-30T04:36:06.656394",
-      "description": ""
-    },
-    "GarethManning/education-agent-skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-08-19T02:54:10.368987",
-      "description": ""
-    },
-    "bloom-directory/bloom": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-11-30T11:01:31.992815",
-      "description": ""
-    },
-    "edonadei/caliper": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-29T08:00:11.564813",
-      "description": ""
-    },
-    "user-attachments/assets": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-02-28T06:11:46.109682",
-      "description": ""
-    },
-    "antonbabenko/terraform-skill": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-02-28T06:11:46.109747",
-      "description": ""
-    },
-    "kulchankas/paranoid": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-08T08:24:05.438640",
-      "description": ""
-    },
-    "tjboudreaux/cc-thinking-skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-08-19T02:54:10.369031",
-      "description": ""
-    },
-    "archcore-ai/archcore": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-07T08:08:25.310419",
-      "description": ""
-    },
-    "Aurite-ai/agent-verifier": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-26T07:23:51.827013",
-      "description": ""
-    },
-    "SandeepAi369/Agent-first-browse": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-11-30T11:01:31.992688",
-      "description": ""
-    },
-    "verdikta/verdikta-applications": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-30T08:01:49.698788",
-      "description": ""
-    },
-    "ruslanlap/cavemenko": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-13T08:55:38.866238",
-      "description": ""
-    },
-    "CloudAI-X/threejs-skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-02-28T06:11:46.109657",
-      "description": ""
-    },
-    "baskduf/FableCodex": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-06-24T06:05:10.068612",
-      "description": ""
-    },
-    "MetaMask/agent-skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-25T07:15:33.461876",
-      "description": ""
-    },
-    "mailtrap/mailtrap-skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-08-22T02:51:17.381478",
-      "description": ""
-    },
-    "luchasarie/bro-skill": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-29T08:00:11.564862",
-      "description": ""
-    },
-    "fujibee/agmsg": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-03T07:34:20.571031",
-      "description": ""
-    },
-    "explorium-ai/vibeprospecting-plugin": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-03T07:34:20.571304",
-      "description": ""
-    },
-    "op7418/Youtube-clipper-skill": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-02-28T06:11:46.109700",
-      "description": ""
-    },
-    "Xquik-dev/tweetclaw": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-03-18T04:13:12.616084",
-      "description": ""
-    },
-    "vanshyadav1408/Omentir": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-08T08:24:05.438303",
-      "description": ""
-    },
-    "scarletkc/agents": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-08-27T12:19:58.041112",
-      "description": ""
-    },
-    "MartinDelophy/ai-video-editor": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-09-15T07:10:12.227990",
-      "description": ""
-    },
-    "lindblomstefan/skills-library": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-08-24T03:00:07.941289",
-      "description": ""
-    },
-    "Orkas-AI/Orkas-VideoStudio": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-08-04T05:12:47.019728",
-      "description": ""
-    },
-    "LambdaTest/agent-skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-04-17T04:48:18.099200",
-      "description": ""
-    },
-    "emotixco/claude-skills-founder": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-29T08:00:11.565041",
-      "description": ""
-    },
-    "publora/skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-16T06:43:09.662084",
-      "description": ""
-    },
-    "firecrawl/cli": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-11-02T08:52:20.291339",
-      "description": ""
-    },
-    "Koloyaaa/academic-translation-toolkit": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-11-30T11:01:31.992780",
-      "description": ""
-    },
-    "Qiuner/birdview": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-03T07:34:20.571197",
-      "description": ""
-    },
-    "alexgaoth/awesome-reverse-engineered": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-11-30T11:01:31.992672",
-      "description": ""
-    },
-    "OptimNow/cloud-finops-skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-16T06:43:09.661987",
-      "description": ""
-    },
-    "truongduy2611/app-store-preflight-skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-03-24T04:07:55.842135",
-      "description": ""
-    },
-    "manavmishra/ZeroSlop": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-09-15T07:10:12.227703",
-      "description": ""
-    },
-    "amirkiarafiei/subagent-cli-skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-09-15T07:10:12.227795",
-      "description": ""
-    },
-    "federicodeponte/opendraft": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-11-06T08:54:54.439067",
-      "description": ""
-    },
-    "komal-SkyNET/claude-skill-homeassistant": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-02-28T06:11:46.109781",
-      "description": ""
-    },
-    "allxsmith/bestax": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-13T08:55:38.866152",
-      "description": ""
-    },
-    "career-ops-hq/career-ops": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-24T06:51:44.723929",
-      "description": ""
-    },
-    "nowork-studio/notfair-plugin": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-08-30T07:51:08.161290",
-      "description": ""
-    },
-    "AugustusW/audio-tldr-skill": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-28T07:54:23.307445",
-      "description": ""
-    },
-    "9929y/mesh-gradient-generation": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-11-02T08:52:20.291535",
-      "description": ""
-    },
-    "YannisKiefer/dark-psychology-skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-08-26T03:01:32.222375",
-      "description": ""
-    },
-    "cypress-io/ai-toolkit": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-06-06T05:52:47.947560",
-      "description": ""
-    },
-    "mvanhorn/last30days-skill": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-04-12T04:45:49.696657",
-      "description": ""
-    },
-    "hedralab/eskill": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-08-24T03:00:07.941182",
-      "description": ""
-    },
-    "chrisryugj/kordoc": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-26T07:23:51.827069",
-      "description": ""
-    },
-    "yusufkaraaslan/Skill_Seekers": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-02-28T06:11:46.109782",
-      "description": ""
-    },
-    "eatmoreduck/boss-zhipin-scraper": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-03T07:34:20.571219",
-      "description": ""
-    },
-    "anysearch-ai/anysearch-skill": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-11-30T11:01:31.992633",
-      "description": ""
-    },
-    "voygr-tech/placecall": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-23T06:56:38.054818",
-      "description": ""
-    },
-    "tronghieu/agent-skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-03T07:34:20.571290",
-      "description": ""
-    },
-    "Upload-Post/upload-post-skill": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-07T08:08:25.310289",
-      "description": ""
-    },
-    "massimodeluisa/recursive-decomposition-skill": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-02-28T06:11:46.109664",
-      "description": ""
-    },
-    "google/skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-05-25T06:26:02.112996",
-      "description": ""
-    },
-    "arifszn/slide-wright": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-23T06:56:38.054621",
-      "description": ""
-    },
-    "forjd/better-writing": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-05T08:18:56.397614",
-      "description": ""
-    },
-    "beastlabai/multi-llm-plugin": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-30T08:01:49.698545",
-      "description": ""
-    },
-    "laulauraluo/ai-code-review-triage": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-11-16T08:58:56.263540",
-      "description": ""
-    },
-    "appeeky/aso-skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-11-02T08:52:20.291443",
-      "description": ""
-    },
-    "CHSZLab/AgenticAlgorithmEngineering": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-11-30T11:01:31.992608",
-      "description": ""
-    },
-    "hasuwini77/3d-logo-skill": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-19T07:17:41.968576",
-      "description": ""
-    },
-    "DeadInternetStudios/100x-engineer-skill": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-11-30T11:01:31.992864",
-      "description": ""
-    },
-    "zarazhangrui/frontend-slides": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-02-28T06:11:46.109687",
-      "description": ""
-    },
-    "Vladimir-Human/humanizer-ru": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-08-13T04:09:14.345092",
-      "description": ""
-    },
-    "dannwaneri/spec-writer": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-08-27T12:19:58.041087",
-      "description": ""
-    },
-    "SHADOWPR0/beautiful_prose": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-02-28T06:11:46.109759",
-      "description": ""
-    },
-    "ZeKaiNie/universal-examprep-skill": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-09-23T07:20:00.022757",
-      "description": ""
-    },
-    "HKTITAN/skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-11-30T11:01:31.992716",
-      "description": ""
-    },
-    "wgwtest/novel-writing": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-03T07:34:20.571237",
-      "description": ""
-    },
-    "AbubakrChan/product-launch-motion": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-29T08:00:11.564966",
-      "description": ""
-    },
-    "wrg32786/aigent-os": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-11-16T08:58:56.263450",
-      "description": ""
-    },
-    "Kinprove/genealogy-research-recipes": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-11-06T08:54:54.439117",
-      "description": ""
-    },
-    "awrshift/agent-memory-kit": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-11-02T08:52:20.291383",
-      "description": ""
-    },
-    "RAKKUNN/vicem": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-30T08:01:49.698768",
-      "description": ""
-    },
-    "takechanman1228/claude-ecom": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-03-13T04:02:15.426327",
-      "description": ""
-    },
-    "xberg-io/xberg": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-08-30T07:51:08.161237",
-      "description": ""
-    },
-    "rebelytics/one-skill-to-rule-them-all": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-09-06T06:50:04.264915",
-      "description": ""
-    },
-    "Innei/ryugi": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-11-30T11:01:31.992684",
-      "description": ""
-    },
-    "modem-dev/skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-08-19T02:54:10.368859",
-      "description": ""
-    },
-    "krisyangdev/motionboard": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-11-02T08:52:20.291458",
-      "description": ""
-    },
-    "ramzesenok/iOS-Accessibility-Audit-Skill": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-03-03T04:04:40.453737",
-      "description": ""
-    },
-    "ColinGPT9/clips-studio": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-11-30T11:01:31.992834",
-      "description": ""
-    },
-    "Cap-go/capgo-skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-30T08:01:49.698687",
-      "description": ""
-    },
-    "mobbin/skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-11-02T08:52:20.291417",
-      "description": ""
-    },
-    "fvadicamo/dev-agent-skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-02-28T06:11:46.109651",
-      "description": ""
-    },
-    "ScrapingBee/scrapingbee-cli": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-11-06T08:54:54.439305",
-      "description": ""
-    },
-    "akii-technologies-ltd/akii-seo-ai-search-optimizer": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-11-16T08:58:56.263647",
-      "description": ""
-    },
-    "alinaqi/maggy": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-08-30T07:51:08.161090",
-      "description": ""
-    },
-    "AgriciDaniel/claude-seo": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-02-28T06:11:46.109697",
-      "description": ""
-    },
-    "radres/call-me": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-29T08:00:11.564761",
-      "description": ""
-    },
-    "swaylq/humanize-chinese": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-08-26T03:01:32.222456",
+      "discovered_at": "2026-08-30T07:51:08.161276",
       "description": ""
     },
     "0design/unslop-skill": {
@@ -900,1034 +25,9 @@
       "discovered_at": "2026-11-06T08:54:54.438719",
       "description": ""
     },
-    "crawlbase/crawlbase-mcp": {
+    "NVIDIA/skills": {
       "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-09-02T06:47:27.550912",
-      "description": ""
-    },
-    "assafkip/claudemy": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-19T07:17:41.968460",
-      "description": ""
-    },
-    "kgraph57/mckinsey-style-visualization-skill": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-08-22T02:51:17.381428",
-      "description": ""
-    },
-    "AceDataCloud/Skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-19T07:17:41.968703",
-      "description": ""
-    },
-    "danoszz/penthera": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-30T08:01:49.698857",
-      "description": ""
-    },
-    "zilliztech/milvus-skill": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-31T07:58:40.726514",
-      "description": ""
-    },
-    "mblode/agent-skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-09-23T07:20:00.022627",
-      "description": ""
-    },
-    "helloo1568/slidemuse": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-11-30T11:01:31.992640",
-      "description": ""
-    },
-    "CosmoBlk/email-marketing-bible": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-02-28T06:11:46.109733",
-      "description": ""
-    },
-    "Vladimir-Human/ru-marketplace-mcp": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-11-16T08:58:56.263596",
-      "description": ""
-    },
-    "antvis/AVA": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-11-06T08:54:54.439169",
-      "description": ""
-    },
-    "efremidze/swift-patterns-skill": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-02-28T06:11:46.109666",
-      "description": ""
-    },
-    "vmware-skills/VMware-AIops": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-08-30T07:51:08.161070",
-      "description": ""
-    },
-    "woniu9524/open-web-bridge": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-08-24T03:00:07.941255",
-      "description": ""
-    },
-    "uucz/moyu": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-03-25T04:09:26.578976",
-      "description": ""
-    },
-    "morluto/rea": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-08-17T02:56:36.132248",
-      "description": ""
-    },
-    "veniceai/skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-04-26T04:58:07.062876",
-      "description": ""
-    },
-    "Tubo2333/obsidian-knowledge-brain": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-07-11T05:11:30.667785",
-      "description": ""
-    },
-    "wiltodelta/remove-ai-watermarks": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-29T08:00:11.564762",
-      "description": ""
-    },
-    "d1vai/d1v-cli": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-09-06T06:50:04.264905",
-      "description": ""
-    },
-    "muratcankoylan/Agent-Skills-for-Context-Engineering": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-02-28T06:11:46.109668",
-      "description": ""
-    },
-    "rootlyhq/rootly-mcp-server": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-08-30T07:51:08.161095",
-      "description": ""
-    },
-    "wshuyi/x-article-publisher-skill": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-02-28T06:11:46.109739",
-      "description": ""
-    },
-    "mukul975/Anthropic-Cybersecurity-Skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-03-24T04:07:55.842127",
-      "description": ""
-    },
-    "browser-act/skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-08-04T05:12:47.019801",
-      "description": ""
-    },
-    "czlonkowski/n8n-skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-02-28T06:11:46.109734",
-      "description": ""
-    },
-    "JimmySadek/video-fetcher-to-markdown": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-11-02T08:52:20.291338",
-      "description": ""
-    },
-    "mims-harvard/ToolUniverse": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-11-30T11:01:31.992679",
-      "description": ""
-    },
-    "fullselfbrowsing/FSB": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-29T08:00:11.565023",
-      "description": ""
-    },
-    "oil-oil/oil-ui": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-16T06:43:09.661939",
-      "description": ""
-    },
-    "szarkans/multi": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-16T06:43:09.661938",
-      "description": ""
-    },
-    "bevibing/tutor-skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-08-30T07:51:08.161312",
-      "description": ""
-    },
-    "k-kolomeitsev/data-structure-protocol": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-02-28T06:11:46.109692",
-      "description": ""
-    },
-    "ethos-link/rails-conventions": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-03-19T04:11:47.127733",
-      "description": ""
-    },
-    "gal-a/qikly": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-08T08:24:05.438607",
-      "description": ""
-    },
-    "lukstei/slop-grader": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-09-22T07:17:20.752357",
-      "description": ""
-    },
-    "777genius/agent-notifications": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-30T08:01:49.698778",
-      "description": ""
-    },
-    "wrsmith108/varlock-claude-skill": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-02-28T06:11:46.109705",
-      "description": ""
-    },
-    "gomarble-ai/marketing-agent": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-11-30T11:01:31.992826",
-      "description": ""
-    },
-    "kensaurus/skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-13T08:55:38.866043",
-      "description": ""
-    },
-    "ohad6k/emulo": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-08-04T05:12:47.019713",
-      "description": ""
-    },
-    "vaibhavarora14/job-application-agent": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-09-06T06:50:04.264849",
-      "description": ""
-    },
-    "Illyism/seo-skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-11-16T08:58:56.263621",
-      "description": ""
-    },
-    "Leonxlnx/taste-skill": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-02-28T06:11:46.109777",
-      "description": ""
-    },
-    "siril9/presentation-skill": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-13T08:55:38.866165",
-      "description": ""
-    },
-    "tinqiao-oss/engramory": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-11-02T08:52:20.291371",
-      "description": ""
-    },
-    "lawve-ai/awesome-legal-skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-08-30T07:51:08.161266",
-      "description": ""
-    },
-    "Bomx/distribb-skill": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-08-04T05:12:47.019788",
-      "description": ""
-    },
-    "gfargo/tui-design-skill": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-11-30T11:01:31.992708",
-      "description": ""
-    },
-    "dreammis/social-auto-upload": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-30T08:01:49.698709",
-      "description": ""
-    },
-    "en/copilot": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-02-28T06:11:46.109676",
-      "description": ""
-    },
-    "MSG91/m91-skill": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-30T08:01:49.698619",
-      "description": ""
-    },
-    "backtrue/thinkwithblack-skill": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-11-30T11:01:31.992606",
-      "description": ""
-    },
-    "cbrock84/headcount": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-30T08:01:49.698803",
-      "description": ""
-    },
-    "nodemaven/skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-11-16T08:58:56.263582",
-      "description": ""
-    },
-    "foryourhealth111-pixel/Vibe-Skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-05-04T05:33:15.897122",
-      "description": ""
-    },
-    "PleasePrompto/notebooklm-skill": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-02-28T06:11:46.109723",
-      "description": ""
-    },
-    "snyk/agent-scan": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-02-28T06:11:46.109722",
-      "description": ""
-    },
-    "smixs/creative-director-skill": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-03-02T04:03:57.135263",
-      "description": ""
-    },
-    "sanjay3290/ai-skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-02-28T06:11:46.109659",
-      "description": ""
-    },
-    "rameerez/claude-code-startup-skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-02-28T06:11:46.109671",
-      "description": ""
-    },
-    "moxno/privacyscrubber-mcp": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-19T07:17:41.968705",
-      "description": ""
-    },
-    "talkstream/ru-text": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-04-02T04:18:35.406190",
-      "description": ""
-    },
-    "meodai/skill": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-03-26T04:23:38.737230",
-      "description": ""
-    },
-    "awss1i/assay": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-11-16T08:58:56.263461",
-      "description": ""
-    },
-    "kcy4334-lgtm/translate-book-arxiv": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-11-30T11:01:31.992626",
-      "description": ""
-    },
-    "abdiraimov-otabek/dashboard-design-skill": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-11-30T11:01:31.992649",
-      "description": ""
-    },
-    "sametbrr/llm-wiki-manager": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-06-21T06:49:37.801488",
-      "description": ""
-    },
-    "Protocol-zero-0/compound-memory": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-11-30T11:01:31.992561",
-      "description": ""
-    },
-    "blader/humanizer": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-02-28T06:11:46.109669",
-      "description": ""
-    },
-    "prisma/skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-13T08:55:38.866131",
-      "description": ""
-    },
-    "thedotmack/claude-mem": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-08-22T02:51:17.381608",
-      "description": ""
-    },
-    "zhuyansen/backlink-guard": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-11-30T11:01:31.992573",
-      "description": ""
-    },
-    "swiftlysingh/excalidraw-cli": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-11-06T08:54:54.439263",
-      "description": ""
-    },
-    "salemalem/npmscan-mcp-plugin": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-11-02T08:52:20.291325",
-      "description": ""
-    },
-    "lackeyjb/playwright-skill": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-02-28T06:11:46.109779",
-      "description": ""
-    },
-    "fishzjp/qa-skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-03T07:34:20.571211",
-      "description": ""
-    },
-    "huifer/WellAlly-health": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-08-30T07:51:08.161260",
-      "description": ""
-    },
-    "Orchestra-Research/AI-Research-SKILLs": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-08-30T07:51:08.161146",
-      "description": ""
-    },
-    "rnthking/redya-skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-11-30T11:01:31.992730",
-      "description": ""
-    },
-    "Egonex-AI/Understand-Anything": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-08-30T07:51:08.161055",
-      "description": ""
-    },
-    "Atomic-Mail/atomic-mail-agentic": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-09T08:28:22.931654",
-      "description": ""
-    },
-    "Kayforkind/reimagine-it": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-09-06T06:50:04.264857",
-      "description": ""
-    },
-    "K-Dense-AI/scientific-agent-skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-08-30T07:51:08.161292",
-      "description": ""
-    },
-    "infrasity-labs/dev-gtm-claude-skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-06-13T06:15:12.292043",
-      "description": ""
-    },
-    "open-salesblink/skill": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-30T08:01:49.698675",
-      "description": ""
-    },
-    "Alisa0808/vibe-creating-skill": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-07-11T05:11:30.667753",
-      "description": ""
-    },
-    "reliefeai/browser-relay": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-08-14T04:05:30.662464",
-      "description": ""
-    },
-    "SeanZoR/claude-speed-reader": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-02-28T06:11:46.109704",
-      "description": ""
-    },
-    "speakeasy-api/sdk-generation-skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-11-16T08:58:56.263651",
-      "description": ""
-    },
-    "squirrelscan/skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-03T07:34:20.571146",
-      "description": ""
-    },
-    "EricJujianZou/rederive": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-30T08:01:49.698520",
-      "description": ""
-    },
-    "transloadit/skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-02-28T06:11:46.109647",
-      "description": ""
-    },
-    "shalintripathi/saas-marketing-agents": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-30T08:01:49.698897",
-      "description": ""
-    },
-    "elithril/blender-kiln": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-13T08:55:38.866099",
-      "description": ""
-    },
-    "obendidi/trackflow": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-11-30T11:01:31.992771",
-      "description": ""
-    },
-    "qdrant/skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-04-05T04:27:58.191456",
-      "description": ""
-    },
-    "HeshamFS/materials-simulation-skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-02-28T06:11:46.109637",
-      "description": ""
-    },
-    "nagameTW/formosa-humanizer": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-16T06:43:09.662034",
-      "description": ""
-    },
-    "testdino-hq/playwright-skill": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-03-04T03:59:05.699835",
-      "description": ""
-    },
-    "saleh-alhaddad/itqan-engineering": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-09-15T07:10:12.227841",
-      "description": ""
-    },
-    "yang0/handraw-style": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-19T07:17:41.968397",
-      "description": ""
-    },
-    "bitwize-music-studio/claude-ai-music-skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-03-27T04:25:02.026192",
-      "description": ""
-    },
-    "honeydew-ai/honeydew-ai-coding-agents-plugins": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-05-11T05:57:30.843662",
-      "description": ""
-    },
-    "obra/superpowers": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-02-28T06:11:46.109748",
-      "description": ""
-    },
-    "e2e-inc/e2e": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-11-30T11:01:31.992811",
-      "description": ""
-    },
-    "thousandflowers/skillreaper": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-08-24T03:00:07.941052",
-      "description": ""
-    },
-    "Charlie85270/Dorothy": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-03-11T04:01:18.385205",
-      "description": ""
-    },
-    "mcollina/skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-03-26T04:23:38.737221",
-      "description": ""
-    },
-    "makevoid/motion-graphics-music-video-skill-noimage": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-11-16T08:58:56.263584",
-      "description": ""
-    },
-    "bablobanov/hermes-agent-telegram-checklist": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-11-02T08:52:20.291498",
-      "description": ""
-    },
-    "momentic-ai/skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-11-16T08:58:56.263643",
-      "description": ""
-    },
-    "karero/croftweaver": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-29T08:00:11.565080",
-      "description": ""
-    },
-    "chrono-meta/forge-harness": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-08-24T03:00:07.941277",
-      "description": ""
-    },
-    "hussi9/skill-router": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-11-30T11:01:31.992574",
-      "description": ""
-    },
-    "ChatCut-Inc/agent-plugin": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-11-06T08:54:54.438787",
-      "description": ""
-    },
-    "phuryn/pm-skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-03-07T03:50:49.944432",
-      "description": ""
-    },
-    "gokapso/agent-skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-02-28T06:11:46.109681",
-      "description": ""
-    },
-    "pashov/skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-11-16T08:58:56.263435",
-      "description": ""
-    },
-    "orziz/odai": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-08-24T03:00:07.941126",
-      "description": ""
-    },
-    "SHADOWPR0/security-bluebook-builder": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-02-28T06:11:46.109688",
-      "description": ""
-    },
-    "sujunmin/agy-ppt": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-14T07:05:10.952911",
-      "description": ""
-    },
-    "gitroomhq/postiz-agent": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-04-21T04:47:34.668928",
-      "description": ""
-    },
-    "UiPath/coder_eval": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-03T07:34:20.571178",
-      "description": ""
-    },
-    "MohamedAbdallah-14/unslop": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-05-04T05:33:15.897058",
-      "description": ""
-    },
-    "prompt-security/clawsec": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-02-28T06:11:46.109757",
-      "description": ""
-    },
-    "SupercmoHQ/superCMO-skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-08-21T02:59:26.320745",
-      "description": ""
-    },
-    "indranilbanerjee/digital-marketing-pro": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-05-25T06:26:02.113137",
-      "description": ""
-    },
-    "Paramchoudhary/ResumeSkills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-02-28T06:11:46.109694",
-      "description": ""
-    },
-    "goul4rt/lgpd-skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-11-30T11:01:31.992582",
-      "description": ""
-    },
-    "Kevin7Qi/codex-collab": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-03-18T04:13:12.616103",
-      "description": ""
-    },
-    "officialzeroxyz/zero-plugins": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-07-01T06:24:41.061322",
-      "description": ""
-    },
-    "kochetkov-ma/claude-brewcode": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-30T08:01:49.698894",
-      "description": ""
-    },
-    "gongdear/cline-pilot": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-16T06:43:09.662022",
-      "description": ""
-    },
-    "Ericyoung-183/alpha-insights": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-06-13T06:15:12.292062",
-      "description": ""
-    },
-    "Hyacehila/humanizer-zh-next": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-30T08:01:49.698488",
-      "description": ""
-    },
-    "JasonColapietro/suede-creator-skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-08-08T03:22:41.001818",
-      "description": ""
-    },
-    "AvdLee/SwiftUI-Agent-Skill": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-02-28T06:11:46.109728",
-      "description": ""
-    },
-    "wendylabsinc/claude-skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-08-30T07:51:08.161139",
-      "description": ""
-    },
-    "aeonfun/aeon": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-08-22T02:51:17.381411",
-      "description": ""
-    },
-    "exadel-inc/agentic-readiness-assessment": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-03T07:34:20.571067",
-      "description": ""
-    },
-    "finom/vovk": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-23T06:56:38.054799",
-      "description": ""
-    },
-    "Linked-API/linkedin-skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-07-11T05:11:30.667678",
-      "description": ""
-    },
-    "zapier/zapier-mcp": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-08-14T04:05:30.662329",
-      "description": ""
-    },
-    "teableio/agent-skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-30T08:01:49.698812",
-      "description": ""
-    },
-    "raintree-technology/hig-doctor": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-08-30T07:51:08.161276",
-      "description": ""
-    },
-    "more-io/claude-apple-bridges": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-03-02T04:03:57.135402",
-      "description": ""
-    },
-    "ReScienceLab/opc-skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-02-28T06:11:46.109737",
-      "description": ""
-    },
-    "hyperb1iss/unifly": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-29T08:00:11.565063",
-      "description": ""
-    },
-    "mattpocock/skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-03-24T04:07:55.842066",
-      "description": ""
-    },
-    "selfishprimate/seekter": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-11-30T11:01:31.992563",
-      "description": ""
-    },
-    "tw93/Mole": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-11-16T08:58:56.263518",
-      "description": ""
-    },
-    "hermes-labs-ai/lintlang": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-03T07:34:20.571291",
-      "description": ""
-    },
-    "serpapi/serpapi-cli": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-09-04T06:55:06.827700",
-      "description": ""
-    },
-    "laolaoshiren/claude-code-skills-zh": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-30T08:01:49.698625",
-      "description": ""
-    },
-    "GAURAV-1313/codecall": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-11-02T08:52:20.291267",
-      "description": ""
-    },
-    "Aboudjem/humanizer-skill": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-11-06T08:54:54.438875",
-      "description": ""
-    },
-    "oliver-zehentleitner/keep-the-why": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-08-04T05:12:47.019693",
-      "description": ""
-    },
-    "VoDaiLocz/kilo-kit-mcp": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-09-06T06:50:04.264686",
-      "description": ""
-    },
-    "buddy/buddy-plugin": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-11-16T08:58:56.263552",
-      "description": ""
-    },
-    "helius-labs/core-ai": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-03-19T04:11:47.127804",
-      "description": ""
-    },
-    "drogers0/gh-image": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-08-13T04:09:14.345205",
-      "description": ""
-    },
-    "cyperx84/claude-skills-mental-models": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-09-15T07:10:12.227974",
-      "description": ""
-    },
-    "eduardo-sl/go-agent-skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-08-14T04:05:30.662400",
-      "description": ""
-    },
-    "sandbaseai/sandbase-skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-08-26T03:01:32.222490",
-      "description": ""
-    },
-    "realkimbarrett/advertising-skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-04-12T04:45:49.696765",
-      "description": ""
-    },
-    "gooseworks-ai/goose-skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-08-14T04:05:30.662376",
-      "description": ""
-    },
-    "anasfik/FlutterGuard": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-11-30T11:01:31.992643",
-      "description": ""
-    },
-    "NoizAI/skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-03-09T04:06:16.390854",
-      "description": ""
-    },
-    "perso-ai/perso-dubbing-plugin": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-08-19T02:54:10.368819",
-      "description": ""
-    },
-    "ZhangHanDong/makepad-skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-02-28T06:11:46.109684",
-      "description": ""
-    },
-    "hermes-labs-ai/little-canary": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-13T08:55:38.866268",
-      "description": ""
-    },
-    "khendzel/skills-janitor": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-08-13T04:09:14.345115",
-      "description": ""
-    },
-    "crawlbase/langchain-crawlbase": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-09-02T06:47:27.550943",
-      "description": ""
-    },
-    "KalarisLabs/research-agent-skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-30T08:01:49.698666",
-      "description": ""
-    },
-    "apify/awesome-skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-26T07:23:51.826810",
-      "description": ""
-    },
-    "scarletkc/vexor": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-02-28T06:11:46.109743",
-      "description": ""
-    },
-    "Sendmux/skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-07-11T05:11:30.667646",
-      "description": ""
-    },
-    "sergebulaev/linkedin-skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-08-14T04:05:30.662333",
-      "description": ""
-    },
-    "BrianRWagner/ai-marketing-claude-code-skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-08-30T07:51:08.161324",
-      "description": ""
-    },
-    "jgsystemsconsulting/jgs-se-knowledge-packs": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-30T08:01:49.698528",
-      "description": ""
-    },
-    "iart-ai/motion-skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-11-30T11:01:31.992558",
-      "description": ""
-    },
-    "serpapi/serpapi-search-tools-python": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-09-04T06:55:06.827913",
-      "description": ""
-    },
-    "op7418/NanoBanana-PPT-Skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-02-28T06:11:46.109672",
-      "description": ""
-    },
-    "socai-io/jev-social": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-03T07:34:20.571249",
-      "description": ""
-    },
-    "dembrandt/dembrandt-skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-05-25T06:26:02.113029",
-      "description": ""
-    },
-    "jthack/ffuf_claude_skill": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-02-28T06:11:46.109783",
-      "description": ""
-    },
-    "thedesignproject/agent-skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-11-16T08:58:56.263570",
-      "description": ""
-    },
-    "zhuyansen/new-term-radar": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-11-06T08:54:54.439506",
-      "description": ""
-    },
-    "hanfang/claude-memory-skill": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-02-28T06:11:46.109774",
-      "description": ""
-    },
-    "zilliztech/mfs": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-08-13T04:09:14.345093",
-      "description": ""
-    },
-    "HUANGCHIHHUNGLeo/claude-real-video": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-08-16T02:57:09.139462",
-      "description": ""
-    },
-    "KyungHwanKim-devs/kubegap": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-11-16T08:58:56.263538",
-      "description": ""
-    },
-    "rlaope/oh-my-hermes": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-29T08:00:11.565141",
-      "description": ""
-    },
-    "trycourier/courier-skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-04-05T04:27:58.191532",
-      "description": ""
-    },
-    "hanhuark/mechanical-engineering-research-skill": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-06-24T06:05:10.068651",
-      "description": ""
-    },
-    "rorkai/app-store-connect-cli-skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-08-30T07:51:08.161136",
-      "description": ""
-    },
-    "Maksim-Burtsev/simple-man": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-08-24T03:00:07.941171",
-      "description": ""
-    },
-    "Panniantong/Agent-Reach": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-06-24T06:05:10.068647",
-      "description": ""
-    },
-    "ysskrishna/ai-agent-skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-29T08:00:11.564884",
-      "description": ""
-    },
-    "ScrapeCreators/social-media-research-skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-09-06T06:50:04.264902",
-      "description": ""
-    },
-    "superdesigndev/superdesign-skill": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-08-19T02:54:10.368884",
-      "description": ""
-    },
-    "Tencent/AI-Infra-Guard": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-09-15T07:10:12.227583",
-      "description": ""
-    },
-    "everyinfra/everyinfra-agent-plugins": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-11-16T08:58:56.263472",
-      "description": ""
-    },
-    "mhfed/vn-law-check": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-11-16T08:58:56.263541",
-      "description": ""
-    },
-    "ZeroPointRepo/youtube-skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-08-17T02:56:36.132123",
+      "discovered_at": "2026-05-25T06:26:02.113163",
       "description": ""
     },
     "dmoshehun-prog/learn-from-materials": {
@@ -1935,99 +35,89 @@
       "discovered_at": "2026-10-03T07:34:20.571144",
       "description": ""
     },
-    "izzzzzi/agent-assh": {
+    "eduardo-sl/go-agent-skills": {
       "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-11-16T08:58:56.263595",
+      "discovered_at": "2026-08-14T04:05:30.662400",
       "description": ""
     },
-    "GanyuanRan/Aegis": {
+    "fullselfbrowsing/FSB": {
       "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-06-13T06:15:12.291965",
+      "discovered_at": "2026-10-29T08:00:11.565023",
       "description": ""
     },
-    "vshulcz/deja-vu": {
+    "EveryInc/charlie-cfo-skill": {
       "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-08-26T03:01:32.222385",
+      "discovered_at": "2026-02-28T06:11:46.109754",
       "description": ""
     },
-    "rhiever/evident-charts": {
+    "ibelick/ui-skills": {
       "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-11-16T08:58:56.263569",
+      "discovered_at": "2026-02-28T06:11:46.109714",
       "description": ""
     },
-    "VoltAgent/awesome-codex-subagents": {
+    "squirrelscan/skills": {
       "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-03-20T04:04:12.610548",
+      "discovered_at": "2026-10-03T07:34:20.571146",
       "description": ""
     },
-    "off-grid-ai/skills": {
+    "gongdear/cline-pilot": {
       "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-11-30T11:01:31.992624",
+      "discovered_at": "2026-10-16T06:43:09.662022",
       "description": ""
     },
-    "MetcalfSolutions/Satori": {
+    "e2e-inc/e2e": {
       "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-11-02T08:52:20.291384",
+      "discovered_at": "2026-11-30T11:01:31.992811",
       "description": ""
     },
-    "marvkr/better-design": {
+    "wshuyi/x-article-publisher-skill": {
       "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-13T08:55:38.866121",
+      "discovered_at": "2026-02-28T06:11:46.109739",
       "description": ""
     },
-    "celo-org/celopedia-skills": {
+    "rebelytics/one-skill-to-rule-them-all": {
       "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-11-06T08:54:54.439021",
+      "discovered_at": "2026-09-06T06:50:04.264915",
       "description": ""
     },
-    "crawlbase/n8n-nodes-crawlbase": {
+    "shalintripathi/saas-marketing-agents": {
       "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-09-02T06:47:27.550982",
+      "discovered_at": "2026-10-30T08:01:49.698897",
       "description": ""
     },
-    "yuwen-cool/yuwen-publish-precheck": {
+    "efremidze/swift-patterns-skill": {
       "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-21T07:02:11.279406",
+      "discovered_at": "2026-02-28T06:11:46.109666",
       "description": ""
     },
-    "Frihet-io/frihet-mcp": {
+    "eatmoreduck/boss-zhipin-scraper": {
       "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-11-16T08:58:56.263452",
+      "discovered_at": "2026-10-03T07:34:20.571219",
       "description": ""
     },
-    "wanshuiyin/Auto-claude-code-research-in-sleep": {
+    "CloudAI-X/threejs-skills": {
       "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-03-13T04:02:15.426342",
+      "discovered_at": "2026-02-28T06:11:46.109657",
       "description": ""
     },
-    "Simon-He95/markstream-vue": {
+    "Hyacehila/humanizer-zh-next": {
       "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-08-14T04:05:30.662346",
+      "discovered_at": "2026-10-30T08:01:49.698488",
       "description": ""
     },
-    "JayPokale/Chisle": {
+    "huifer/WellAlly-health": {
       "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-29T08:00:11.564932",
+      "discovered_at": "2026-08-30T07:51:08.161260",
       "description": ""
     },
-    "conorluddy/ios-simulator-skill": {
+    "everyinfra/seo-skills": {
       "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-02-28T06:11:46.109702",
+      "discovered_at": "2026-11-16T08:58:56.263428",
       "description": ""
     },
-    "coderabbitai/skills": {
+    "thedotmack/claude-mem": {
       "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-03-27T04:25:02.026242",
-      "description": ""
-    },
-    "supercorp-ai/supercov": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-28T07:54:23.307589",
-      "description": ""
-    },
-    "nexscope-ai/eCommerce-Skills": {
-      "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-10-26T07:23:51.826859",
+      "discovered_at": "2026-08-22T02:51:17.381608",
       "description": ""
     },
     "BehiSecc/VibeSec-Skill": {
@@ -2035,14 +125,799 @@
       "discovered_at": "2026-03-04T03:59:05.699915",
       "description": ""
     },
-    "KhazP/vibe-coding-prompt-template": {
+    "orwa-mahmoud/nightshift": {
       "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-08-25T02:55:33.102287",
+      "discovered_at": "2026-11-16T08:58:56.263602",
       "description": ""
     },
-    "Optim-Agent/optim-agent": {
+    "arcmira/mcp": {
       "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-08-13T04:09:14.345275",
+      "discovered_at": "2026-11-02T08:52:20.291367",
+      "description": ""
+    },
+    "HeshamFS/materials-simulation-skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-02-28T06:11:46.109637",
+      "description": ""
+    },
+    "plasma-ai/fractal": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-08-14T04:05:30.662299",
+      "description": ""
+    },
+    "obendidi/trackflow": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-11-30T11:01:31.992771",
+      "description": ""
+    },
+    "HUANGCHIHHUNGLeo/claude-real-video": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-08-16T02:57:09.139462",
+      "description": ""
+    },
+    "GiaSip/giasip-skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-10-03T07:34:20.571193",
+      "description": ""
+    },
+    "pattern-ai-labs/agentcall": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-06-24T06:05:10.068579",
+      "description": ""
+    },
+    "rainmanjam/poka-yoke": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-09-06T06:50:04.264856",
+      "description": ""
+    },
+    "AceDataCloud/Skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-10-19T07:17:41.968703",
+      "description": ""
+    },
+    "stjbrown/agent-knowledge": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-08-13T04:09:14.345071",
+      "description": ""
+    },
+    "obra/superpowers-lab": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-02-28T06:11:46.109712",
+      "description": ""
+    },
+    "awrshift/agent-memory-kit": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-11-02T08:52:20.291383",
+      "description": ""
+    },
+    "sametbrr/llm-wiki-manager": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-06-21T06:49:37.801488",
+      "description": ""
+    },
+    "AIDevGTM/gtm-cofounder": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-08-04T05:12:47.019802",
+      "description": ""
+    },
+    "MetcalfSolutions/Satori": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-11-02T08:52:20.291384",
+      "description": ""
+    },
+    "perso-ai/perso-dubbing-plugin": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-08-19T02:54:10.368819",
+      "description": ""
+    },
+    "hyperb1iss/unifly": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-10-29T08:00:11.565063",
+      "description": ""
+    },
+    "ehmo/platform-design-skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-02-28T06:11:46.109721",
+      "description": ""
+    },
+    "zilliztech/milvus-skill": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-10-31T07:58:40.726514",
+      "description": ""
+    },
+    "en/copilot": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-02-28T06:11:46.109676",
+      "description": ""
+    },
+    "vaibhavarora14/job-application-agent": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-09-06T06:50:04.264849",
+      "description": ""
+    },
+    "zarazhangrui/frontend-slides": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-02-28T06:11:46.109687",
+      "description": ""
+    },
+    "luchasarie/bro-skill": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-10-29T08:00:11.564862",
+      "description": ""
+    },
+    "reliefeai/browser-relay": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-08-14T04:05:30.662464",
+      "description": ""
+    },
+    "mims-harvard/ToolUniverse": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-11-30T11:01:31.992679",
+      "description": ""
+    },
+    "ZhuLinsen/alphasift": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-11-30T11:01:31.992606",
+      "description": ""
+    },
+    "mukul975/Anthropic-Cybersecurity-Skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-03-24T04:07:55.842127",
+      "description": ""
+    },
+    "akii-technologies-ltd/akii-seo-ai-search-optimizer": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-11-16T08:58:56.263647",
+      "description": ""
+    },
+    "Protocol-zero-0/compound-memory": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-11-30T11:01:31.992561",
+      "description": ""
+    },
+    "VoltAgent/official-mcp-servers": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-10-05T08:18:56.397707",
+      "description": ""
+    },
+    "d1vai/d1v-cli": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-09-06T06:50:04.264905",
+      "description": ""
+    },
+    "omkamal/pypict-claude-skill": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-02-28T06:11:46.109778",
+      "description": ""
+    },
+    "nowork-studio/notfair-plugin": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-08-30T07:51:08.161290",
+      "description": ""
+    },
+    "UiPath/coder_eval": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-10-03T07:34:20.571178",
+      "description": ""
+    },
+    "ZeKaiNie/universal-examprep-skill": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-09-23T07:20:00.022757",
+      "description": ""
+    },
+    "deanpeters/Product-Manager-Skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-03-04T03:59:05.699901",
+      "description": ""
+    },
+    "Continuum-AI-Corp/OrcaReplay": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-09-15T07:10:12.227781",
+      "description": ""
+    },
+    "vercel-labs/agent-skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-10-30T08:01:49.698769",
+      "description": ""
+    },
+    "kensaurus/skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-10-13T08:55:38.866043",
+      "description": ""
+    },
+    "xberg-io/xberg": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-08-30T07:51:08.161237",
+      "description": ""
+    },
+    "gal-a/qikly": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-10-08T08:24:05.438607",
+      "description": ""
+    },
+    "smixs/creative-director-skill": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-03-02T04:03:57.135263",
+      "description": ""
+    },
+    "transloadit/skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-02-28T06:11:46.109647",
+      "description": ""
+    },
+    "MohamedAbdallah-14/unslop": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-05-04T05:33:15.897058",
+      "description": ""
+    },
+    "modem-dev/skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-08-19T02:54:10.368859",
+      "description": ""
+    },
+    "Kinprove/genealogy-research-recipes": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-11-06T08:54:54.439117",
+      "description": ""
+    },
+    "aeonfun/aeon": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-08-22T02:51:17.381411",
+      "description": ""
+    },
+    "ramzesenok/iOS-Accessibility-Audit-Skill": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-03-03T04:04:40.453737",
+      "description": ""
+    },
+    "robzolkos/skill-rails-upgrade": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-02-28T06:11:46.109679",
+      "description": ""
+    },
+    "OyadotAI/oya-browser": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-11-30T11:01:31.992729",
+      "description": ""
+    },
+    "MetaMask/agent-skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-10-25T07:15:33.461876",
+      "description": ""
+    },
+    "salemalem/npmscan-mcp-plugin": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-11-02T08:52:20.291325",
+      "description": ""
+    },
+    "QingYunA/answer-me-with-html": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-11-06T08:54:54.438952",
+      "description": ""
+    },
+    "siril9/presentation-skill": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-10-13T08:55:38.866165",
+      "description": ""
+    },
+    "dembrandt/dembrandt-skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-05-25T06:26:02.113029",
+      "description": ""
+    },
+    "firecrawl/cli": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-11-02T08:52:20.291339",
+      "description": ""
+    },
+    "buddy/buddy-plugin": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-11-16T08:58:56.263552",
+      "description": ""
+    },
+    "khendzel/skills-janitor": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-08-13T04:09:14.345115",
+      "description": ""
+    },
+    "heygen-com/hyperframes": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-10-31T07:58:40.726436",
+      "description": ""
+    },
+    "serpapi/serpapi-cli": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-09-04T06:55:06.827700",
+      "description": ""
+    },
+    "moxno/privacyscrubber-mcp": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-10-19T07:17:41.968705",
+      "description": ""
+    },
+    "woniu9524/open-web-bridge": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-08-24T03:00:07.941255",
+      "description": ""
+    },
+    "orziz/odai": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-08-24T03:00:07.941126",
+      "description": ""
+    },
+    "mvanhorn/last30days-skill": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-04-12T04:45:49.696657",
+      "description": ""
+    },
+    "metalbear-co/skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-05-05T05:13:28.060844",
+      "description": ""
+    },
+    "shouldnotappearcalm/a-share-skill": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-07-11T05:11:30.667702",
+      "description": ""
+    },
+    "kulchankas/paranoid": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-10-08T08:24:05.438640",
+      "description": ""
+    },
+    "explorium-ai/vibeprospecting-plugin": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-10-03T07:34:20.571304",
+      "description": ""
+    },
+    "wrg32786/aigent-os": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-11-16T08:58:56.263450",
+      "description": ""
+    },
+    "yang0/handraw-style": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-10-19T07:17:41.968397",
+      "description": ""
+    },
+    "kochetkov-ma/claude-brewcode": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-10-30T08:01:49.698894",
+      "description": ""
+    },
+    "anysearch-ai/anysearch-skill": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-11-30T11:01:31.992633",
+      "description": ""
+    },
+    "ysskrishna/ai-agent-skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-10-29T08:00:11.564884",
+      "description": ""
+    },
+    "federicodeponte/opendraft": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-11-06T08:54:54.439067",
+      "description": ""
+    },
+    "CosmoBlk/email-marketing-bible": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-02-28T06:11:46.109733",
+      "description": ""
+    },
+    "rootlyhq/rootly-mcp-server": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-08-30T07:51:08.161095",
+      "description": ""
+    },
+    "takechanman1228/claude-ecom": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-03-13T04:02:15.426327",
+      "description": ""
+    },
+    "teableio/agent-skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-10-30T08:01:49.698812",
+      "description": ""
+    },
+    "uucz/moyu": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-03-25T04:09:26.578976",
+      "description": ""
+    },
+    "czlonkowski/n8n-skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-02-28T06:11:46.109734",
+      "description": ""
+    },
+    "dankofly/perfectify": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-08-26T03:01:32.222545",
+      "description": ""
+    },
+    "ScrapingBee/scrapingbee-cli": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-11-06T08:54:54.439305",
+      "description": ""
+    },
+    "chrisryugj/kordoc": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-10-26T07:23:51.827069",
+      "description": ""
+    },
+    "Illyism/seo-skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-11-16T08:58:56.263621",
+      "description": ""
+    },
+    "backtrue/thinkwithblack-skill": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-11-30T11:01:31.992606",
+      "description": ""
+    },
+    "Paramchoudhary/ResumeSkills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-02-28T06:11:46.109694",
+      "description": ""
+    },
+    "hermes-labs-ai/little-canary": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-10-13T08:55:38.866268",
+      "description": ""
+    },
+    "coderabbitai/skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-03-27T04:25:02.026242",
+      "description": ""
+    },
+    "honeydew-ai/honeydew-ai-coding-agents-plugins": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-05-11T05:57:30.843662",
+      "description": ""
+    },
+    "browser-act/skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-08-04T05:12:47.019801",
+      "description": ""
+    },
+    "YannisKiefer/dark-psychology-skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-08-26T03:01:32.222375",
+      "description": ""
+    },
+    "VoDaiLocz/kilo-kit-mcp": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-09-06T06:50:04.264686",
+      "description": ""
+    },
+    "emotixco/claude-skills-founder": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-10-29T08:00:11.565041",
+      "description": ""
+    },
+    "ognjengt/founder-skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-02-28T06:11:46.109746",
+      "description": ""
+    },
+    "Aurite-ai/agent-verifier": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-10-26T07:23:51.827013",
+      "description": ""
+    },
+    "hanfang/claude-memory-skill": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-02-28T06:11:46.109774",
+      "description": ""
+    },
+    "publora/skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-10-16T06:43:09.662084",
+      "description": ""
+    },
+    "busabase/busabase": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-11-16T08:58:56.263653",
+      "description": ""
+    },
+    "makenotion/claude-code-notion-plugin": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-03-30T04:36:06.656544",
+      "description": ""
+    },
+    "op7418/NanoBanana-PPT-Skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-02-28T06:11:46.109672",
+      "description": ""
+    },
+    "zapier/zapier-mcp": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-08-14T04:05:30.662329",
+      "description": ""
+    },
+    "wanshuiyin/Auto-claude-code-research-in-sleep": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-03-13T04:02:15.426342",
+      "description": ""
+    },
+    "anasfik/FlutterGuard": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-11-30T11:01:31.992643",
+      "description": ""
+    },
+    "edonadei/caliper": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-10-29T08:00:11.564813",
+      "description": ""
+    },
+    "hermoso-ai/hermoso": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-11-30T11:01:31.992610",
+      "description": ""
+    },
+    "Simon-He95/markstream-vue": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-08-14T04:05:30.662346",
+      "description": ""
+    },
+    "csthink/dashmotion": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-07-11T05:11:30.667803",
+      "description": ""
+    },
+    "fishzjp/qa-skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-10-03T07:34:20.571211",
+      "description": ""
+    },
+    "pachca/openapi": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-11-06T08:54:54.439032",
+      "description": ""
+    },
+    "tronghieu/agent-skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-10-03T07:34:20.571290",
+      "description": ""
+    },
+    "checkout-page/ecommerce-skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-10-30T08:01:49.698864",
+      "description": ""
+    },
+    "wrsmith108/varlock-claude-skill": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-02-28T06:11:46.109705",
+      "description": ""
+    },
+    "zscole/model-hierarchy-skill": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-02-28T06:11:46.109674",
+      "description": ""
+    },
+    "morluto/rea": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-08-17T02:56:36.132248",
+      "description": ""
+    },
+    "Digidai/product-manager-skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-03-18T04:13:12.616083",
+      "description": ""
+    },
+    "wrsmith108/linear-claude-skill": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-02-28T06:11:46.109740",
+      "description": ""
+    },
+    "SHADOWPR0/beautiful_prose": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-02-28T06:11:46.109759",
+      "description": ""
+    },
+    "gokapso/agent-skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-02-28T06:11:46.109681",
+      "description": ""
+    },
+    "aaron-he-zhu/aaron-marketing-skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-07-11T05:11:30.667813",
+      "description": ""
+    },
+    "gitroomhq/postiz-agent": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-04-21T04:47:34.668928",
+      "description": ""
+    },
+    "dannwaneri/spec-writer": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-08-27T12:19:58.041087",
+      "description": ""
+    },
+    "cypress-io/ai-toolkit": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-06-06T05:52:47.947560",
+      "description": ""
+    },
+    "open-salesblink/skill": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-10-30T08:01:49.698675",
+      "description": ""
+    },
+    "ilyautov/humanizer-ru": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-09-15T07:10:12.228021",
+      "description": ""
+    },
+    "kcy4334-lgtm/translate-book-arxiv": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-11-30T11:01:31.992626",
+      "description": ""
+    },
+    "helius-labs/core-ai": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-03-19T04:11:47.127804",
+      "description": ""
+    },
+    "yuwen-cool/yuwen-publish-precheck": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-10-21T07:02:11.279406",
+      "description": ""
+    },
+    "op7418/Youtube-clipper-skill": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-02-28T06:11:46.109700",
+      "description": ""
+    },
+    "makenotion/notion-cookbook": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-03-30T04:36:06.656394",
+      "description": ""
+    },
+    "crawlbase/crawlbase-mcp": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-09-02T06:47:27.550912",
+      "description": ""
+    },
+    "chrono-meta/forge-harness": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-08-24T03:00:07.941277",
+      "description": ""
+    },
+    "first-fluke/oh-my-agent": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-10-29T08:00:11.564983",
+      "description": ""
+    },
+    "karero/croftweaver": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-10-29T08:00:11.565080",
+      "description": ""
+    },
+    "truongduy2611/app-store-preflight-skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-03-24T04:07:55.842135",
+      "description": ""
+    },
+    "Ericyoung-183/alpha-insights": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-06-13T06:15:12.292062",
+      "description": ""
+    },
+    "bevibing/tutor-skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-08-30T07:51:08.161312",
+      "description": ""
+    },
+    "AugustusW/audio-tldr-skill": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-10-28T07:54:23.307445",
+      "description": ""
+    },
+    "hlibsuslov/telegram-bot-ui": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-11-30T11:01:31.992671",
+      "description": ""
+    },
+    "frmoretto/clarity-gate": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-02-28T06:11:46.109649",
+      "description": ""
+    },
+    "indranilbanerjee/digital-marketing-pro": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-05-25T06:26:02.113137",
+      "description": ""
+    },
+    "crawlbase/n8n-nodes-crawlbase": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-09-02T06:47:27.550982",
+      "description": ""
+    },
+    "pashov/skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-11-16T08:58:56.263435",
+      "description": ""
+    },
+    "vanshyadav1408/Omentir": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-10-08T08:24:05.438303",
+      "description": ""
+    },
+    "zincio/skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-08-24T03:00:07.941083",
+      "description": ""
+    },
+    "JayPokale/Chisle": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-10-29T08:00:11.564932",
+      "description": ""
+    },
+    "tw93/Mole": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-11-16T08:58:56.263518",
+      "description": ""
+    },
+    "LambdaTest/agent-skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-04-17T04:48:18.099200",
+      "description": ""
+    },
+    "sergebulaev/linkedin-skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-08-14T04:05:30.662333",
+      "description": ""
+    },
+    "NeoLabHQ/context-engineering-kit": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-03-05T04:02:24.313965",
+      "description": ""
+    },
+    "MartinDelophy/ai-video-editor": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-09-15T07:10:12.227990",
+      "description": ""
+    },
+    "citlyze/citlyze-skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-08-24T03:00:07.941080",
+      "description": ""
+    },
+    "DeadInternetStudios/100x-engineer-skill": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-11-30T11:01:31.992864",
+      "description": ""
+    },
+    "verdikta/verdikta-applications": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-10-30T08:01:49.698788",
+      "description": ""
+    },
+    "crawlbase/langchain-crawlbase": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-09-02T06:47:27.550943",
+      "description": ""
+    },
+    "Kayforkind/reimagine-it": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-09-06T06:50:04.264857",
+      "description": ""
+    },
+    "PleasePrompto/notebooklm-skill": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-02-28T06:11:46.109723",
+      "description": ""
+    },
+    "CHSZLab/AgenticAlgorithmEngineering": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-11-30T11:01:31.992608",
+      "description": ""
+    },
+    "sujunmin/agy-ppt": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-10-14T07:05:10.952911",
       "description": ""
     },
     "zxkane/aws-skills": {
@@ -2050,14 +925,404 @@
       "discovered_at": "2026-02-28T06:11:46.109749",
       "description": ""
     },
+    "abdiraimov-otabek/dashboard-design-skill": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-11-30T11:01:31.992649",
+      "description": ""
+    },
+    "trycourier/courier-skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-04-05T04:27:58.191532",
+      "description": ""
+    },
+    "lukstei/slop-grader": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-09-22T07:17:20.752357",
+      "description": ""
+    },
+    "more-io/claude-apple-bridges": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-03-02T04:03:57.135402",
+      "description": ""
+    },
+    "socai-io/jev-social": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-10-03T07:34:20.571249",
+      "description": ""
+    },
+    "coupler-io/skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-10-30T08:01:49.698686",
+      "description": ""
+    },
+    "kgraph57/mckinsey-style-visualization-skill": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-08-22T02:51:17.381428",
+      "description": ""
+    },
+    "SupercmoHQ/superCMO-skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-08-21T02:59:26.320745",
+      "description": ""
+    },
+    "AvdLee/SwiftUI-Agent-Skill": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-02-28T06:11:46.109728",
+      "description": ""
+    },
+    "jgsystemsconsulting/jgs-se-knowledge-packs": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-10-30T08:01:49.698528",
+      "description": ""
+    },
+    "swiftlysingh/excalidraw-cli": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-11-06T08:54:54.439263",
+      "description": ""
+    },
+    "ethos-link/rails-conventions": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-03-19T04:11:47.127733",
+      "description": ""
+    },
+    "muthuishere/hand-drawn-diagrams": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-03-24T04:07:55.842091",
+      "description": ""
+    },
+    "wgwtest/novel-writing": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-10-03T07:34:20.571237",
+      "description": ""
+    },
+    "goul4rt/lgpd-skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-11-30T11:01:31.992582",
+      "description": ""
+    },
+    "szarkans/multi": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-10-16T06:43:09.661938",
+      "description": ""
+    },
+    "radres/call-me": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-10-29T08:00:11.564761",
+      "description": ""
+    },
+    "SeanZoR/claude-speed-reader": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-02-28T06:11:46.109704",
+      "description": ""
+    },
+    "izzzzzi/agent-assh": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-11-16T08:58:56.263595",
+      "description": ""
+    },
+    "Orchestra-Research/AI-Research-SKILLs": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-08-30T07:51:08.161146",
+      "description": ""
+    },
+    "ReScienceLab/opc-skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-02-28T06:11:46.109737",
+      "description": ""
+    },
+    "marvkr/better-design": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-10-13T08:55:38.866121",
+      "description": ""
+    },
+    "hyper-elements/hyper-elements": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-11-30T11:01:31.992579",
+      "description": ""
+    },
+    "prompt-security/clawsec": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-02-28T06:11:46.109757",
+      "description": ""
+    },
+    "arifszn/slide-wright": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-10-23T06:56:38.054621",
+      "description": ""
+    },
+    "HKTITAN/skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-11-30T11:01:31.992716",
+      "description": ""
+    },
+    "Aboudjem/humanizer-skill": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-11-06T08:54:54.438875",
+      "description": ""
+    },
+    "wendylabsinc/claude-skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-08-30T07:51:08.161139",
+      "description": ""
+    },
+    "obra/superpowers": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-02-28T06:11:46.109748",
+      "description": ""
+    },
+    "tinqiao-oss/engramory": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-11-02T08:52:20.291371",
+      "description": ""
+    },
+    "Tencent/AI-Infra-Guard": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-09-15T07:10:12.227583",
+      "description": ""
+    },
+    "lawve-ai/awesome-legal-skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-08-30T07:51:08.161266",
+      "description": ""
+    },
+    "ZeroPointRepo/youtube-skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-08-17T02:56:36.132123",
+      "description": ""
+    },
+    "K-Dense-AI/scientific-agent-skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-08-30T07:51:08.161292",
+      "description": ""
+    },
+    "speakeasy-api/sdk-generation-skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-11-16T08:58:56.263651",
+      "description": ""
+    },
+    "muratcankoylan/Agent-Skills-for-Context-Engineering": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-02-28T06:11:46.109668",
+      "description": ""
+    },
+    "Innei/ryugi": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-11-30T11:01:31.992684",
+      "description": ""
+    },
+    "oil-oil/oil-ui": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-10-16T06:43:09.661939",
+      "description": ""
+    },
+    "rhiever/evident-charts": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-11-16T08:58:56.263569",
+      "description": ""
+    },
+    "appeeky/aso-skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-11-02T08:52:20.291443",
+      "description": ""
+    },
+    "infrasity-labs/dev-gtm-claude-skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-06-13T06:15:12.292043",
+      "description": ""
+    },
+    "exadel-inc/agentic-readiness-assessment": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-10-03T07:34:20.571067",
+      "description": ""
+    },
+    "rorkai/app-store-connect-cli-skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-08-30T07:51:08.161136",
+      "description": ""
+    },
+    "zhuyansen/backlink-guard": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-11-30T11:01:31.992573",
+      "description": ""
+    },
+    "selfishprimate/seekter": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-11-30T11:01:31.992563",
+      "description": ""
+    },
+    "mattpocock/skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-03-24T04:07:55.842066",
+      "description": ""
+    },
+    "OptimNow/cloud-finops-skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-10-16T06:43:09.661987",
+      "description": ""
+    },
+    "user-attachments/assets": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-02-28T06:11:46.109682",
+      "description": ""
+    },
+    "ScrapeCreators/social-media-research-skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-09-06T06:50:04.264902",
+      "description": ""
+    },
+    "Xquik-dev/tweetclaw": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-03-18T04:13:12.616084",
+      "description": ""
+    },
+    "mailtrap/mailtrap-skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-08-22T02:51:17.381478",
+      "description": ""
+    },
+    "rlaope/oh-my-hermes": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-10-29T08:00:11.565141",
+      "description": ""
+    },
+    "ruslanlap/cavemenko": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-10-13T08:55:38.866238",
+      "description": ""
+    },
+    "Leonxlnx/taste-skill": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-02-28T06:11:46.109777",
+      "description": ""
+    },
+    "SandeepAi369/Agent-first-browse": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-11-30T11:01:31.992688",
+      "description": ""
+    },
+    "Koloyaaa/academic-translation-toolkit": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-11-30T11:01:31.992780",
+      "description": ""
+    },
+    "kyy-logs/code-review-gate-skill": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-11-16T08:58:56.263575",
+      "description": ""
+    },
+    "aklofas/kicad-happy": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-04-16T04:50:26.794919",
+      "description": ""
+    },
+    "BrianRWagner/ai-marketing-claude-code-skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-08-30T07:51:08.161324",
+      "description": ""
+    },
+    "elithril/blender-kiln": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-10-13T08:55:38.866099",
+      "description": ""
+    },
+    "Frihet-io/frihet-mcp": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-11-16T08:58:56.263452",
+      "description": ""
+    },
+    "Xquik-dev/x-twitter-scraper": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-05-09T05:20:30.072315",
+      "description": ""
+    },
+    "ilyautov/small-business-ru": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-09-16T07:12:37.696927",
+      "description": ""
+    },
+    "yusufkaraaslan/Skill_Seekers": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-02-28T06:11:46.109782",
+      "description": ""
+    },
+    "oliver-zehentleitner/keep-the-why": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-08-04T05:12:47.019693",
+      "description": ""
+    },
+    "google/skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-05-25T06:26:02.112996",
+      "description": ""
+    },
+    "rameerez/claude-code-startup-skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-02-28T06:11:46.109671",
+      "description": ""
+    },
+    "BingoWon/apple-rag-mcp": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-11-30T11:01:31.992872",
+      "description": ""
+    },
+    "ZhangHanDong/makepad-skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-02-28T06:11:46.109684",
+      "description": ""
+    },
+    "nexscope-ai/eCommerce-Skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-10-26T07:23:51.826859",
+      "description": ""
+    },
     "ollygarden/opentelemetry-agent-skills": {
       "upstream_source": "voltagent_awesome",
       "discovered_at": "2026-10-16T06:43:09.662060",
       "description": ""
     },
-    "cloudflare/security-audit-skill": {
+    "MSG91/m91-skill": {
       "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-09-22T07:17:20.752270",
+      "discovered_at": "2026-10-30T08:01:49.698619",
+      "description": ""
+    },
+    "officialzeroxyz/zero-plugins": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-07-01T06:24:41.061322",
+      "description": ""
+    },
+    "9929y/mesh-gradient-generation": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-11-02T08:52:20.291535",
+      "description": ""
+    },
+    "amirkiarafiei/subagent-cli-skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-09-15T07:10:12.227795",
+      "description": ""
+    },
+    "nextlevelbuilder/ui-ux-pro-max-skill": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-02-28T06:11:46.109744",
+      "description": ""
+    },
+    "beastlabai/multi-llm-plugin": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-10-30T08:01:49.698545",
+      "description": ""
+    },
+    "talkstream/ru-text": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-04-02T04:18:35.406190",
+      "description": ""
+    },
+    "lindblomstefan/skills-library": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-08-24T03:00:07.941289",
+      "description": ""
+    },
+    "Charlie85270/Dorothy": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-03-11T04:01:18.385205",
       "description": ""
     },
     "posteyai/skills": {
@@ -2065,17 +1330,752 @@
       "discovered_at": "2026-10-30T08:01:49.698525",
       "description": ""
     },
+    "jthack/ffuf_claude_skill": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-02-28T06:11:46.109783",
+      "description": ""
+    },
+    "gfargo/tui-design-skill": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-11-30T11:01:31.992708",
+      "description": ""
+    },
+    "nagameTW/formosa-humanizer": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-10-16T06:43:09.662034",
+      "description": ""
+    },
+    "sandbaseai/sandbase-skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-08-26T03:01:32.222490",
+      "description": ""
+    },
+    "rnthking/redya-skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-11-30T11:01:31.992730",
+      "description": ""
+    },
+    "serpapi/serpapi-search-tools-python": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-09-04T06:55:06.827913",
+      "description": ""
+    },
+    "bablobanov/hermes-agent-telegram-checklist": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-11-02T08:52:20.291498",
+      "description": ""
+    },
+    "Linked-API/linkedin-skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-07-11T05:11:30.667678",
+      "description": ""
+    },
+    "snyk/agent-scan": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-02-28T06:11:46.109722",
+      "description": ""
+    },
+    "video-db/skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-03-07T03:50:49.944482",
+      "description": ""
+    },
+    "mobbin/skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-11-02T08:52:20.291417",
+      "description": ""
+    },
+    "celo-org/celopedia-skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-11-06T08:54:54.439021",
+      "description": ""
+    },
+    "momentic-ai/skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-11-16T08:58:56.263643",
+      "description": ""
+    },
+    "ChatCut-Inc/agent-plugin": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-11-06T08:54:54.438787",
+      "description": ""
+    },
+    "tt-a1i/archify": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-09-06T06:50:04.264901",
+      "description": ""
+    },
+    "bitwize-music-studio/claude-ai-music-skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-03-27T04:25:02.026192",
+      "description": ""
+    },
+    "JasonColapietro/suede-creator-skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-08-08T03:22:41.001818",
+      "description": ""
+    },
+    "massimodeluisa/recursive-decomposition-skill": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-02-28T06:11:46.109664",
+      "description": ""
+    },
+    "resend/resend-skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-04-05T04:27:58.191475",
+      "description": ""
+    },
+    "Optim-Agent/optim-agent": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-08-13T04:09:14.345275",
+      "description": ""
+    },
+    "Tubo2333/obsidian-knowledge-brain": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-07-11T05:11:30.667785",
+      "description": ""
+    },
+    "saleh-alhaddad/itqan-engineering": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-09-15T07:10:12.227841",
+      "description": ""
+    },
+    "renezander030/capcut-cli": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-09-23T07:20:00.022583",
+      "description": ""
+    },
+    "Atomic-Mail/atomic-mail-agentic": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-10-09T08:28:22.931654",
+      "description": ""
+    },
+    "hussi9/skill-router": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-11-30T11:01:31.992574",
+      "description": ""
+    },
+    "everyinfra/everyinfra-agent-plugins": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-11-16T08:58:56.263472",
+      "description": ""
+    },
+    "adkit/ads-skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-11-16T08:58:56.263649",
+      "description": ""
+    },
+    "soba-labs/langchain-agent-skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-11-16T08:58:56.263664",
+      "description": ""
+    },
+    "forjd/better-writing": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-10-05T08:18:56.397614",
+      "description": ""
+    },
     "kinlace/parent-recap": {
       "upstream_source": "voltagent_awesome",
       "discovered_at": "2026-11-30T11:01:31.992628",
       "description": ""
     },
-    "muthuishere/hand-drawn-diagrams": {
+    "vshulcz/deja-vu": {
       "upstream_source": "voltagent_awesome",
-      "discovered_at": "2026-03-24T04:07:55.842091",
+      "discovered_at": "2026-08-26T03:01:32.222385",
+      "description": ""
+    },
+    "dreammis/social-auto-upload": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-10-30T08:01:49.698709",
+      "description": ""
+    },
+    "nodemaven/skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-11-16T08:58:56.263582",
+      "description": ""
+    },
+    "danoszz/penthera": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-10-30T08:01:49.698857",
+      "description": ""
+    },
+    "gooseworks-ai/goose-skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-08-14T04:05:30.662376",
+      "description": ""
+    },
+    "manavmishra/ZeroSlop": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-09-15T07:10:12.227703",
+      "description": ""
+    },
+    "Qiuner/birdview": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-10-03T07:34:20.571197",
+      "description": ""
+    },
+    "blader/humanizer": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-02-28T06:11:46.109669",
+      "description": ""
+    },
+    "laulauraluo/ai-code-review-triage": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-11-16T08:58:56.263540",
+      "description": ""
+    },
+    "testdino-hq/playwright-skill": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-03-04T03:59:05.699835",
+      "description": ""
+    },
+    "qingsongcui/ContextCore": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-11-30T11:01:31.992737",
+      "description": ""
+    },
+    "EricJujianZou/rederive": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-10-30T08:01:49.698520",
+      "description": ""
+    },
+    "apitube/news-api-skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-08-24T03:00:07.941291",
+      "description": ""
+    },
+    "agiwhitelist/auteur": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-08-19T02:54:10.369007",
+      "description": ""
+    },
+    "KalarisLabs/research-agent-skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-10-30T08:01:49.698666",
+      "description": ""
+    },
+    "k-kolomeitsev/data-structure-protocol": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-02-28T06:11:46.109692",
+      "description": ""
+    },
+    "komal-SkyNET/claude-skill-homeassistant": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-02-28T06:11:46.109781",
+      "description": ""
+    },
+    "SHADOWPR0/security-bluebook-builder": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-02-28T06:11:46.109688",
+      "description": ""
+    },
+    "scarletkc/vexor": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-02-28T06:11:46.109743",
+      "description": ""
+    },
+    "duyunzhoudyz/dyz-gongwen-skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-11-06T08:54:54.439212",
+      "description": ""
+    },
+    "awss1i/assay": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-11-16T08:58:56.263461",
+      "description": ""
+    },
+    "antvis/AVA": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-11-06T08:54:54.439169",
+      "description": ""
+    },
+    "foryourhealth111-pixel/Vibe-Skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-05-04T05:33:15.897122",
+      "description": ""
+    },
+    "skymanbp/cc-tree": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-10-23T06:56:38.054877",
+      "description": ""
+    },
+    "zilliztech/mfs": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-08-13T04:09:14.345093",
+      "description": ""
+    },
+    "thedesignproject/agent-skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-11-16T08:58:56.263570",
+      "description": ""
+    },
+    "prisma/skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-10-13T08:55:38.866131",
+      "description": ""
+    },
+    "tjboudreaux/cc-thinking-skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-08-19T02:54:10.369031",
+      "description": ""
+    },
+    "cyperx84/claude-skills-mental-models": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-09-15T07:10:12.227974",
+      "description": ""
+    },
+    "cbrock84/headcount": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-10-30T08:01:49.698803",
+      "description": ""
+    },
+    "NoizAI/skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-03-09T04:06:16.390854",
+      "description": ""
+    },
+    "GarethManning/education-agent-skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-08-19T02:54:10.368987",
+      "description": ""
+    },
+    "hqhq1025/skill-optimizer": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-04-14T04:44:31.965661",
+      "description": ""
+    },
+    "ColinGPT9/clips-studio": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-11-30T11:01:31.992834",
+      "description": ""
+    },
+    "archcore-ai/archcore": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-10-07T08:08:25.310419",
+      "description": ""
+    },
+    "fvadicamo/dev-agent-skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-02-28T06:11:46.109651",
+      "description": ""
+    },
+    "tushaarmehtaa/tushar-skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-10-28T07:54:23.307539",
+      "description": ""
+    },
+    "OneWave-AI/claude-skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-10-03T07:34:20.570984",
+      "description": ""
+    },
+    "makevoid/motion-graphics-music-video-skill-noimage": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-11-16T08:58:56.263584",
+      "description": ""
+    },
+    "realkimbarrett/advertising-skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-04-12T04:45:49.696765",
+      "description": ""
+    },
+    "thousandflowers/skillreaper": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-08-24T03:00:07.941052",
+      "description": ""
+    },
+    "Sendmux/skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-07-11T05:11:30.667646",
+      "description": ""
+    },
+    "Panniantong/Agent-Reach": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-06-24T06:05:10.068647",
+      "description": ""
+    },
+    "career-ops-hq/career-ops": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-10-24T06:51:44.723929",
+      "description": ""
+    },
+    "gomarble-ai/marketing-agent": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-11-30T11:01:31.992826",
+      "description": ""
+    },
+    "hermes-labs-ai/lintlang": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-10-03T07:34:20.571291",
+      "description": ""
+    },
+    "alexgaoth/awesome-reverse-engineered": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-11-30T11:01:31.992672",
+      "description": ""
+    },
+    "AbubakrChan/product-launch-motion": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-10-29T08:00:11.564966",
+      "description": ""
+    },
+    "antonbabenko/terraform-skill": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-02-28T06:11:46.109747",
+      "description": ""
+    },
+    "iart-ai/motion-skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-11-30T11:01:31.992558",
+      "description": ""
+    },
+    "GAURAV-1313/codecall": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-11-02T08:52:20.291267",
+      "description": ""
+    },
+    "zhuyansen/new-term-radar": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-11-06T08:54:54.439506",
+      "description": ""
+    },
+    "hasuwini77/3d-logo-skill": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-10-19T07:17:41.968576",
+      "description": ""
+    },
+    "degausai/wonda": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-04-17T04:48:18.099189",
+      "description": ""
+    },
+    "777genius/agent-notifications": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-10-30T08:01:49.698778",
+      "description": ""
+    },
+    "baskduf/FableCodex": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-06-24T06:05:10.068612",
+      "description": ""
+    },
+    "assafkip/claudemy": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-10-19T07:17:41.968460",
+      "description": ""
+    },
+    "helloo1568/slidemuse": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-11-30T11:01:31.992640",
+      "description": ""
+    },
+    "angular/skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-04-21T04:47:34.668930",
+      "description": ""
+    },
+    "scarletkc/agents": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-08-27T12:19:58.041112",
+      "description": ""
+    },
+    "veniceai/skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-04-26T04:58:07.062876",
+      "description": ""
+    },
+    "Maksim-Burtsev/simple-man": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-08-24T03:00:07.941171",
+      "description": ""
+    },
+    "AgriciDaniel/claude-seo": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-02-28T06:11:46.109697",
+      "description": ""
+    },
+    "Upload-Post/upload-post-skill": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-10-07T08:08:25.310289",
+      "description": ""
+    },
+    "apify/awesome-skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-10-26T07:23:51.826810",
+      "description": ""
+    },
+    "qdrant/skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-04-05T04:27:58.191456",
+      "description": ""
+    },
+    "VoltAgent/awesome-codex-subagents": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-03-20T04:04:12.610548",
+      "description": ""
+    },
+    "JimmySadek/video-fetcher-to-markdown": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-11-02T08:52:20.291338",
+      "description": ""
+    },
+    "fujibee/agmsg": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-10-03T07:34:20.571031",
+      "description": ""
+    },
+    "VoltAgent/voltagent": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-02-28T06:11:46.109786",
+      "description": ""
+    },
+    "RAKKUNN/vicem": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-10-30T08:01:49.698768",
+      "description": ""
+    },
+    "laolaoshiren/claude-code-skills-zh": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-10-30T08:01:49.698625",
+      "description": ""
+    },
+    "allxsmith/bestax": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-10-13T08:55:38.866152",
+      "description": ""
+    },
+    "mcollina/skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-03-26T04:23:38.737221",
+      "description": ""
+    },
+    "hedralab/eskill": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-08-24T03:00:07.941182",
+      "description": ""
+    },
+    "sno-ai/sno-station-skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-10-30T08:01:49.698824",
+      "description": ""
+    },
+    "finom/vovk": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-10-23T06:56:38.054799",
+      "description": ""
+    },
+    "Orkas-AI/Orkas-VideoStudio": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-08-04T05:12:47.019728",
+      "description": ""
+    },
+    "KyungHwanKim-devs/kubegap": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-11-16T08:58:56.263538",
+      "description": ""
+    },
+    "Egonex-AI/Understand-Anything": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-08-30T07:51:08.161055",
+      "description": ""
+    },
+    "alinaqi/maggy": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-08-30T07:51:08.161090",
+      "description": ""
+    },
+    "phuryn/pm-skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-03-07T03:50:49.944432",
+      "description": ""
+    },
+    "deusyu/translate-book": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-03-24T04:07:55.842108",
+      "description": ""
+    },
+    "taisly/agent": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-07-11T05:11:30.667750",
+      "description": ""
+    },
+    "bloom-directory/bloom": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-11-30T11:01:31.992815",
+      "description": ""
+    },
+    "superdesigndev/superdesign-skill": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-08-19T02:54:10.368884",
+      "description": ""
+    },
+    "sanjay3290/ai-skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-02-28T06:11:46.109659",
+      "description": ""
+    },
+    "Cap-go/capgo-skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-10-30T08:01:49.698687",
+      "description": ""
+    },
+    "meodai/skill": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-03-26T04:23:38.737230",
+      "description": ""
+    },
+    "ohad6k/emulo": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-08-04T05:12:47.019713",
+      "description": ""
+    },
+    "lackeyjb/playwright-skill": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-02-28T06:11:46.109779",
+      "description": ""
+    },
+    "hanhuark/mechanical-engineering-research-skill": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-06-24T06:05:10.068651",
+      "description": ""
+    },
+    "kklimuk/docx-cli": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-10-29T08:00:11.564913",
+      "description": ""
+    },
+    "vmware-skills/VMware-AIops": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-08-30T07:51:08.161070",
+      "description": ""
+    },
+    "supercorp-ai/supercov": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-10-28T07:54:23.307589",
+      "description": ""
+    },
+    "unbrowse-ai/unbrowse": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-10-07T08:08:25.310069",
+      "description": ""
+    },
+    "off-grid-ai/skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-11-30T11:01:31.992624",
+      "description": ""
+    },
+    "Kevin7Qi/codex-collab": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-03-18T04:13:12.616103",
+      "description": ""
+    },
+    "KhazP/vibe-coding-prompt-template": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-08-25T02:55:33.102287",
+      "description": ""
+    },
+    "Alisa0808/vibe-creating-skill": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-07-11T05:11:30.667753",
+      "description": ""
+    },
+    "Bomx/distribb-skill": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-08-04T05:12:47.019788",
+      "description": ""
+    },
+    "cloudflare/security-audit-skill": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-09-22T07:17:20.752270",
+      "description": ""
+    },
+    "Neeeophytee/finding-unknowns-skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-08-13T04:09:14.345124",
+      "description": ""
+    },
+    "mhfed/vn-law-check": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-11-16T08:58:56.263541",
+      "description": ""
+    },
+    "drogers0/gh-image": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-08-13T04:09:14.345205",
+      "description": ""
+    },
+    "swaylq/humanize-chinese": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-08-26T03:01:32.222456",
+      "description": ""
+    },
+    "NotMyself/claude-win11-speckit-update-skill": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-02-28T06:11:46.109680",
+      "description": ""
+    },
+    "mblode/agent-skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-09-23T07:20:00.022627",
+      "description": ""
+    },
+    "wiltodelta/remove-ai-watermarks": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-10-29T08:00:11.564762",
+      "description": ""
+    },
+    "coreyhaines31/marketingskills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-02-28T06:11:46.109720",
+      "description": ""
+    },
+    "CSS-Electronics/can-bus-reverse-engineering-skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-11-30T11:01:31.992778",
+      "description": ""
+    },
+    "PSPDFKit-labs/nutrient-agent-skill": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-02-28T06:11:46.109696",
+      "description": ""
+    },
+    "krisyangdev/motionboard": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-11-02T08:52:20.291458",
+      "description": ""
+    },
+    "redis/agent-skills": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-05-04T05:33:15.897039",
+      "description": ""
+    },
+    "GanyuanRan/Aegis": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-06-13T06:15:12.291965",
+      "description": ""
+    },
+    "voygr-tech/placecall": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-10-23T06:56:38.054818",
+      "description": ""
+    },
+    "openaccountants/openaccountants": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-04-17T04:48:18.099204",
+      "description": ""
+    },
+    "Vladimir-Human/ru-marketplace-mcp": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-11-16T08:58:56.263596",
+      "description": ""
+    },
+    "conorluddy/ios-simulator-skill": {
+      "upstream_source": "voltagent_awesome",
+      "discovered_at": "2026-02-28T06:11:46.109702",
       "description": ""
     }
   },
-  "last_updated": "2026-12-05T10:10:42.263368",
+  "last_updated": "2026-12-06T09:52:31.548236",
   "total_count": 415
 }
